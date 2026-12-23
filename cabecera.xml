@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="dobleM 21/12/2026 20:47" generator-info-url="t.me/EPG_dobleM">
+<tv generator-info-name="dobleM 22/12/2026 21:20" generator-info-url="t.me/EPG_dobleM">
 	<channel id="La 1 HD">
 		<display-name>La 1</display-name>
 		<display-name>La 1.TV</display-name>
@@ -3740,16 +3740,16 @@
 		<display-name>Somos Cine 1080</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Somos%20Cine.png" />
 	</channel>
-	<channel id="Cuéntame">
-		<display-name>Cuéntame</display-name>
-		<display-name>Cuéntame.TV</display-name>
-		<display-name>Cuéntame SD</display-name>
-		<display-name>Cuéntame HD</display-name>
-		<display-name>Cuéntame FHD</display-name>
-		<display-name>Cuéntame UHD</display-name>
-		<display-name>Cuéntame 720</display-name>
-		<display-name>Cuéntame 1080</display-name>
-		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Cu%C3%A9ntame.png" />
+	<channel id="Cuéntame Cómo Pasó">
+		<display-name>Cuéntame Cómo Pasó</display-name>
+		<display-name>Cuéntame Cómo Pasó.TV</display-name>
+		<display-name>Cuéntame Cómo Pasó SD</display-name>
+		<display-name>Cuéntame Cómo Pasó HD</display-name>
+		<display-name>Cuéntame Cómo Pasó FHD</display-name>
+		<display-name>Cuéntame Cómo Pasó UHD</display-name>
+		<display-name>Cuéntame Cómo Pasó 720</display-name>
+		<display-name>Cuéntame Cómo Pasó 1080</display-name>
+		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Cu%C3%A9ntame%20C%C3%B3mo%20Pas%C3%B3.png" />
 	</channel>
 	<channel id="Los Conciertos de Radio 3">
 		<display-name>Los Conciertos de Radio 3</display-name>
@@ -3772,6 +3772,17 @@
 		<display-name>70 años 720</display-name>
 		<display-name>70 años 1080</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/70%20a%C3%B1os.png" />
+	</channel>
+	<channel id="Navidad">
+		<display-name>Navidad</display-name>
+		<display-name>Navidad.TV</display-name>
+		<display-name>Navidad SD</display-name>
+		<display-name>Navidad HD</display-name>
+		<display-name>Navidad FHD</display-name>
+		<display-name>Navidad UHD</display-name>
+		<display-name>Navidad 720</display-name>
+		<display-name>Navidad 1080</display-name>
+		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Navidad.png" />
 	</channel>
 	<channel id="TVE Internacional Europa">
 		<display-name>TVE Internacional Europa</display-name>
@@ -4532,6 +4543,28 @@
 		<display-name>FoQ 1080</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/FoQ.png" />
 	</channel>
+	<channel id="Navidad atresplayer">
+		<display-name>Navidad atresplayer</display-name>
+		<display-name>Navidad atresplayer.TV</display-name>
+		<display-name>Navidad atresplayer SD</display-name>
+		<display-name>Navidad atresplayer HD</display-name>
+		<display-name>Navidad atresplayer FHD</display-name>
+		<display-name>Navidad atresplayer UHD</display-name>
+		<display-name>Navidad atresplayer 720</display-name>
+		<display-name>Navidad atresplayer 1080</display-name>
+		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Navidad%20atresplayer.png" />
+	</channel>
+	<channel id="Nostalgia atresplayer">
+		<display-name>Nostalgia atresplayer</display-name>
+		<display-name>Nostalgia atresplayer.TV</display-name>
+		<display-name>Nostalgia atresplayer SD</display-name>
+		<display-name>Nostalgia atresplayer HD</display-name>
+		<display-name>Nostalgia atresplayer FHD</display-name>
+		<display-name>Nostalgia atresplayer UHD</display-name>
+		<display-name>Nostalgia atresplayer 720</display-name>
+		<display-name>Nostalgia atresplayer 1080</display-name>
+		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Nostalgia%20atresplayer.png" />
+	</channel>
 	<channel id="Clásicos atresplayer">
 		<display-name>Clásicos atresplayer</display-name>
 		<display-name>Clásicos atresplayer.TV</display-name>
@@ -4629,7 +4662,7 @@
 		<display-name>Infinity En la calle UHD</display-name>
 		<display-name>Infinity En la calle 720</display-name>
 		<display-name>Infinity En la calle 1080</display-name>
-		<icon src="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)" />
+		<icon src="https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)|https://img-prod-api2.mediasetplay.mediaset.it/api/images/by/v5/esp/bym%3A106dc47ba6d58327%2Foriginal%2FChannel-logo_Infinity-En-la-calle.png/single/87/87@2?r=%202x&quot;%20media=&quot;(max-width:%201023px)" />
 	</channel>
 	<channel id="Infinity Viajes">
 		<display-name>Infinity Viajes</display-name>
