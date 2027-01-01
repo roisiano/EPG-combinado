@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="dobleM 30/12/2026 20:48" generator-info-url="t.me/EPG_dobleM">
+<tv generator-info-name="dobleM 31/12/2026 20:48" generator-info-url="t.me/EPG_dobleM">
 	<channel id="La 1 HD">
 		<display-name>La 1</display-name>
 		<display-name>La 1.TV</display-name>
@@ -5438,50 +5438,6 @@
 		<display-name>PTV Málaga 1080</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/PTV%20M%C3%A1laga.png" />
 	</channel>
-	<channel id="Unbeaten (DAZN)">
-		<display-name>Unbeaten (DAZN)</display-name>
-		<display-name>Unbeaten (DAZN).TV</display-name>
-		<display-name>Unbeaten (DAZN) SD</display-name>
-		<display-name>Unbeaten (DAZN) HD</display-name>
-		<display-name>Unbeaten (DAZN) FHD</display-name>
-		<display-name>Unbeaten (DAZN) UHD</display-name>
-		<display-name>Unbeaten (DAZN) 720</display-name>
-		<display-name>Unbeaten (DAZN) 1080</display-name>
-		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Unbeaten%20(DAZN).png" />
-	</channel>
-	<channel id="NFL Network (DAZN)">
-		<display-name>NFL Network (DAZN)</display-name>
-		<display-name>NFL Network (DAZN).TV</display-name>
-		<display-name>NFL Network (DAZN) SD</display-name>
-		<display-name>NFL Network (DAZN) HD</display-name>
-		<display-name>NFL Network (DAZN) FHD</display-name>
-		<display-name>NFL Network (DAZN) UHD</display-name>
-		<display-name>NFL Network (DAZN) 720</display-name>
-		<display-name>NFL Network (DAZN) 1080</display-name>
-		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/NFL%20Network%20(DAZN).png" />
-	</channel>
-	<channel id="Red Bull TV (DAZN)">
-		<display-name>Red Bull TV (DAZN)</display-name>
-		<display-name>Red Bull TV (DAZN).TV</display-name>
-		<display-name>Red Bull TV (DAZN) SD</display-name>
-		<display-name>Red Bull TV (DAZN) HD</display-name>
-		<display-name>Red Bull TV (DAZN) FHD</display-name>
-		<display-name>Red Bull TV (DAZN) UHD</display-name>
-		<display-name>Red Bull TV (DAZN) 720</display-name>
-		<display-name>Red Bull TV (DAZN) 1080</display-name>
-		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Red%20Bull%20TV%20(DAZN).png" />
-	</channel>
-	<channel id="Primera Federación (DAZN)">
-		<display-name>Primera Federación (DAZN)</display-name>
-		<display-name>Primera Federación (DAZN).TV</display-name>
-		<display-name>Primera Federación (DAZN) SD</display-name>
-		<display-name>Primera Federación (DAZN) HD</display-name>
-		<display-name>Primera Federación (DAZN) FHD</display-name>
-		<display-name>Primera Federación (DAZN) UHD</display-name>
-		<display-name>Primera Federación (DAZN) 720</display-name>
-		<display-name>Primera Federación (DAZN) 1080</display-name>
-		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n%20(DAZN).png" />
-	</channel>
 	<channel id="DAZN Bundesliga">
 		<display-name>DAZN Bundesliga</display-name>
 		<display-name>DAZN Bundesliga.TV</display-name>
@@ -5834,6 +5790,117 @@
 		<display-name>1+1 International 1080</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/1%2B1%20International.png" />
 	</channel>
+	<channel id="NFL Network (DAZN)">
+		<display-name>NFL Network (DAZN)</display-name>
+		<display-name>NFL Network (DAZN).TV</display-name>
+		<display-name>NFL Network (DAZN) SD</display-name>
+		<display-name>NFL Network (DAZN) HD</display-name>
+		<display-name>NFL Network (DAZN) FHD</display-name>
+		<display-name>NFL Network (DAZN) UHD</display-name>
+		<display-name>NFL Network (DAZN) 720</display-name>
+		<display-name>NFL Network (DAZN) 1080</display-name>
+		<icon src="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_102795/fit/center/center/none/80/320/320/webp/image?brand=dazn" />
+	</channel>
+	<channel id="FIFA+ (DAZN)">
+		<display-name>FIFA+ (DAZN)</display-name>
+		<display-name>FIFA+ (DAZN).TV</display-name>
+		<display-name>FIFA+ (DAZN) SD</display-name>
+		<display-name>FIFA+ (DAZN) HD</display-name>
+		<display-name>FIFA+ (DAZN) FHD</display-name>
+		<display-name>FIFA+ (DAZN) UHD</display-name>
+		<display-name>FIFA+ (DAZN) 720</display-name>
+		<display-name>FIFA+ (DAZN) 1080</display-name>
+		<icon src="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_194841/fit/center/center/none/80/320/320/webp/image?brand=dazn" />
+	</channel>
+	<channel id="FIFA+ Women (DAZN)">
+		<display-name>FIFA+ Women (DAZN)</display-name>
+		<display-name>FIFA+ Women (DAZN).TV</display-name>
+		<display-name>FIFA+ Women (DAZN) SD</display-name>
+		<display-name>FIFA+ Women (DAZN) HD</display-name>
+		<display-name>FIFA+ Women (DAZN) FHD</display-name>
+		<display-name>FIFA+ Women (DAZN) UHD</display-name>
+		<display-name>FIFA+ Women (DAZN) 720</display-name>
+		<display-name>FIFA+ Women (DAZN) 1080</display-name>
+		<icon src="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_194711/fit/center/center/none/80/320/320/webp/image?brand=dazn" />
+	</channel>
+	<channel id="Rally TV (DAZN)">
+		<display-name>Rally TV (DAZN)</display-name>
+		<display-name>Rally TV (DAZN).TV</display-name>
+		<display-name>Rally TV (DAZN) SD</display-name>
+		<display-name>Rally TV (DAZN) HD</display-name>
+		<display-name>Rally TV (DAZN) FHD</display-name>
+		<display-name>Rally TV (DAZN) UHD</display-name>
+		<display-name>Rally TV (DAZN) 720</display-name>
+		<display-name>Rally TV (DAZN) 1080</display-name>
+		<icon src="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_Rally_TV/fit/center/center/none/80/320/320/webp/image?brand=dazn" />
+	</channel>
+	<channel id="FIBA TV (DAZN)">
+		<display-name>FIBA TV (DAZN)</display-name>
+		<display-name>FIBA TV (DAZN).TV</display-name>
+		<display-name>FIBA TV (DAZN) SD</display-name>
+		<display-name>FIBA TV (DAZN) HD</display-name>
+		<display-name>FIBA TV (DAZN) FHD</display-name>
+		<display-name>FIBA TV (DAZN) UHD</display-name>
+		<display-name>FIBA TV (DAZN) 720</display-name>
+		<display-name>FIBA TV (DAZN) 1080</display-name>
+		<icon src="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_amg00633c1/fit/center/center/none/80/320/320/webp/image?brand=dazn" />
+	</channel>
+	<channel id="Red Bull TV (DAZN)">
+		<display-name>Red Bull TV (DAZN)</display-name>
+		<display-name>Red Bull TV (DAZN).TV</display-name>
+		<display-name>Red Bull TV (DAZN) SD</display-name>
+		<display-name>Red Bull TV (DAZN) HD</display-name>
+		<display-name>Red Bull TV (DAZN) FHD</display-name>
+		<display-name>Red Bull TV (DAZN) UHD</display-name>
+		<display-name>Red Bull TV (DAZN) 720</display-name>
+		<display-name>Red Bull TV (DAZN) 1080</display-name>
+		<icon src="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_132852/fit/center/center/none/80/320/320/webp/image?brand=dazn" />
+		<icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/76959da1-ade3-4b6e-994a-72b33ad673f6.png" />
+	</channel>
+	<channel id="Unbeaten (DAZN)">
+		<display-name>Unbeaten (DAZN)</display-name>
+		<display-name>Unbeaten (DAZN).TV</display-name>
+		<display-name>Unbeaten (DAZN) SD</display-name>
+		<display-name>Unbeaten (DAZN) HD</display-name>
+		<display-name>Unbeaten (DAZN) FHD</display-name>
+		<display-name>Unbeaten (DAZN) UHD</display-name>
+		<display-name>Unbeaten (DAZN) 720</display-name>
+		<display-name>Unbeaten (DAZN) 1080</display-name>
+		<icon src="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_129048/fit/center/center/none/80/320/320/webp/image?brand=dazn" />
+	</channel>
+	<channel id="Primera Federación (DAZN)">
+		<display-name>Primera Federación (DAZN)</display-name>
+		<display-name>Primera Federación (DAZN).TV</display-name>
+		<display-name>Primera Federación (DAZN) SD</display-name>
+		<display-name>Primera Federación (DAZN) HD</display-name>
+		<display-name>Primera Federación (DAZN) FHD</display-name>
+		<display-name>Primera Federación (DAZN) UHD</display-name>
+		<display-name>Primera Federación (DAZN) 720</display-name>
+		<display-name>Primera Federación (DAZN) 1080</display-name>
+		<icon src="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_PrimFed001/fit/center/center/none/80/320/320/webp/image?brand=dazn" />
+	</channel>
+	<channel id="Fox Footy (DAZN)">
+		<display-name>Fox Footy (DAZN)</display-name>
+		<display-name>Fox Footy (DAZN).TV</display-name>
+		<display-name>Fox Footy (DAZN) SD</display-name>
+		<display-name>Fox Footy (DAZN) HD</display-name>
+		<display-name>Fox Footy (DAZN) FHD</display-name>
+		<display-name>Fox Footy (DAZN) UHD</display-name>
+		<display-name>Fox Footy (DAZN) 720</display-name>
+		<display-name>Fox Footy (DAZN) 1080</display-name>
+		<icon src="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_dazn_LTV_FAF/fit/center/center/none/80/320/320/webp/image?brand=dazn" />
+	</channel>
+	<channel id="Fox League (DAZN)">
+		<display-name>Fox League (DAZN)</display-name>
+		<display-name>Fox League (DAZN).TV</display-name>
+		<display-name>Fox League (DAZN) SD</display-name>
+		<display-name>Fox League (DAZN) HD</display-name>
+		<display-name>Fox League (DAZN) FHD</display-name>
+		<display-name>Fox League (DAZN) UHD</display-name>
+		<display-name>Fox League (DAZN) 720</display-name>
+		<display-name>Fox League (DAZN) 1080</display-name>
+		<icon src="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_dazn_LTV_SP2/fit/center/center/none/80/320/320/webp/image?brand=dazn" />
+	</channel>
 	<channel id="En Familia (Rakuten TV)">
 		<display-name>En Familia (Rakuten TV)</display-name>
 		<display-name>En Familia (Rakuten TV).TV</display-name>
@@ -6008,18 +6075,6 @@
 		<display-name>Red Bull TV UHD</display-name>
 		<display-name>Red Bull TV 720</display-name>
 		<display-name>Red Bull TV 1080</display-name>
-		<icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/76959da1-ade3-4b6e-994a-72b33ad673f6.png" />
-	</channel>
-	<channel id="FIFA+">
-		<display-name>FIFA+</display-name>
-		<display-name>FIFA+.TV</display-name>
-		<display-name>FIFA+ SD</display-name>
-		<display-name>FIFA+ HD</display-name>
-		<display-name>FIFA+ FHD</display-name>
-		<display-name>FIFA+ UHD</display-name>
-		<display-name>FIFA+ 720</display-name>
-		<display-name>FIFA+ 1080</display-name>
-		<icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/e2bc4647-5158-44b1-a14e-6b541ed03997.png" />
 	</channel>
 	<channel id="DSPORTS">
 		<display-name>DSPORTS</display-name>
