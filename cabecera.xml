@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="dobleM 31/12/2026 20:48" generator-info-url="t.me/EPG_dobleM">
+<tv generator-info-name="dobleM 01/01/2027 20:48" generator-info-url="t.me/EPG_dobleM">
 	<channel id="La 1 HD">
 		<display-name>La 1</display-name>
 		<display-name>La 1.TV</display-name>
@@ -5546,17 +5546,6 @@
 		<display-name>DAZN Liga F 3 UHD</display-name>
 		<display-name>DAZN Liga F 3 720</display-name>
 		<display-name>DAZN Liga F 3 1080</display-name>
-		<icon src="https://image.discovery.indazn.com/eu/v4/onboarding-images/none/sn_5k620c7y6dlbmcm88dt3eb7t/fill/center/top/none/100/0/0/png/image/25/g" />
-	</channel>
-	<channel id="DAZN Liga F 4">
-		<display-name>DAZN Liga F 4</display-name>
-		<display-name>DAZN Liga F 4.TV</display-name>
-		<display-name>DAZN Liga F 4 SD</display-name>
-		<display-name>DAZN Liga F 4 HD</display-name>
-		<display-name>DAZN Liga F 4 FHD</display-name>
-		<display-name>DAZN Liga F 4 UHD</display-name>
-		<display-name>DAZN Liga F 4 720</display-name>
-		<display-name>DAZN Liga F 4 1080</display-name>
 		<icon src="https://image.discovery.indazn.com/eu/v4/onboarding-images/none/sn_5k620c7y6dlbmcm88dt3eb7t/fill/center/top/none/100/0/0/png/image/25/g" />
 	</channel>
 	<channel id="DAZN National League">
